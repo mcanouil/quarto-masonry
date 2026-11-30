@@ -27,10 +27,10 @@ website:
   repo-url: https://github.com/mcanouil/quarto-masonry
   open-graph:
     image: assets/social/og-image.png
-    image-alt: "The quarto-masonry social card: the extension name and the \"filter\" badge over the line \"Create beautiful responsive grid layouts effortlessly\", beside a dark code window showing document.qmd."
+    image-alt: "Social card for quarto-masonry: the name over the line 'Turn a fenced div into a cascading Masonry.js grid, set with attributes.', with the type filter under a thin line."
   twitter-card:
     image: assets/social/og-image.png
-    image-alt: "The quarto-masonry social card: the extension name and the \"filter\" badge over the line \"Create beautiful responsive grid layouts effortlessly\", beside a dark code window showing document.qmd."
+    image-alt: "Social card for quarto-masonry: the name over the line 'Turn a fenced div into a cascading Masonry.js grid, set with attributes.', with the type filter under a thin line."
   # The Quarto project root is docs/, so the repository links need the
   # subdirectory the pages actually live in; without it every "Edit this page"
   # and "Report an issue" link points at the repository root and 404s.
