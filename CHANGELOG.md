@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Bug Fixes
+
+- fix: Check each grid as an element, so a wrongly typed attribute on a `.grid` division is reported once.
+
 ## 0.5.0 (2026-09-23)
 
 ### New Features

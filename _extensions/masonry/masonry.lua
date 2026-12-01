@@ -261,11 +261,11 @@ local function process_grid(div)
     return div
   end
 
-  --- The whole 'grid' group is resolved once, ahead of the three reads below
-  --- that each remove one of these attributes from the element, so a value
-  --- the schema rejects is named exactly one time regardless of which of the
-  --- three reads would otherwise have reached it first.
-  local resolved = checker:attributes(div.attributes, 'grid')
+  --- The element is resolved once, ahead of the three reads below that each
+  --- remove one of these attributes from the element, so a value the schema
+  --- rejects is named exactly one time regardless of which of the three reads
+  --- would otherwise have reached it first.
+  local resolved = checker:element(div)
 
   --- @type table<string, string> Friendly attribute values keyed without prefix
   local attributes = {}
