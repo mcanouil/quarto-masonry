@@ -2,9 +2,10 @@
 
 ## Unreleased
 
-### Bug Fixes
+### Refactoring
 
-- fix: Check each grid as an element, so a wrongly typed attribute on a `.grid` division is reported once.
+- refactor: Check each grid as an element, so its attributes are resolved from its classes, identifier and type.
+- build: Update the vendored Lua modules to 2.15.0 and the schema validator to 2.5.0.
 
 ## 0.5.0 (2026-09-23)
 
