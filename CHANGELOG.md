@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.5.1 (2026-12-01)
+
 ### Refactoring
 
 - refactor: Check each grid as an element, so its attributes are resolved from its classes, identifier and type.
