@@ -6,7 +6,61 @@ authors:
   - name: "Mickaël CANOUIL, _Ph.D._"
     orcid: "0000-0002-3396-4549"
     url: "https://mickael.canouil.fr"
+page-layout: full
+title-block-style: none
+toc: false
+anchor-sections: false
 ---
+
+::: {.atelier-landing}
+
+::: {.atelier-hero .centred}
+
+::: {.atelier-hero-text}
+
+[Quarto filter]{.atelier-eyebrow}
+
+# Masonry
+
+[Cascading grid layouts, without writing the JavaScript.]{.atelier-lead}
+
+::: {.atelier-actions}
+
+[Get started](#quick-start){.btn .btn-primary .btn-lg}
+[See the examples](examples.qmd){.btn .btn-outline-primary .btn-lg}
+
+:::
+
+::: {.panel-tabset}
+
+## Terminal
+
+```{.bash filename="Terminal"}
+quarto add {{< var extension.reference >}}
+```
+
+This will install the extension under the `_extensions` subdirectory.
+If you are using version control, you will want to check in this directory.
+
+## Quarto Wizard
+
+Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wizard):
+
+::: {.btn-group role="group" aria-label="Quarto Wizard installer options"}
+
+[Visual Studio Code](vscode://mcanouil.quarto-wizard/install?repo={{< var extension.wizard-reference >}}){.btn .btn-outline-primary title="Install {{< var extension.reference >}} in Visual Studio Code using the Quarto Wizard extension."}
+[Positron](positron://mcanouil.quarto-wizard/install?repo={{< var extension.wizard-reference >}}){.btn .btn-outline-primary title="Install {{< var extension.reference >}} in Positron using the Quarto Wizard extension."}
+[VSCodium](vscodium://mcanouil.quarto-wizard/install?repo={{< var extension.wizard-reference >}}){.btn .btn-outline-primary title="Install {{< var extension.reference >}} in VSCodium using the Quarto Wizard extension."}
+
+:::
+
+:::
+
+:::
+
+:::
+
+:::
 
 ::: {.callout-caution}
 This extension is experimental, and its interface may still change.
@@ -17,25 +71,6 @@ Using it by hand means loading the library, writing an initialiser, and encoding
 
 `masonry` does all three.
 A fenced div with the `.grid` class becomes a grid, its `.grid-item` children are laid out, and the options are written as ordinary attributes.
-
-## Installation
-
-```bash
-quarto add {{< var extension.reference >}}
-```
-
-This will install the extension under the `_extensions` subdirectory.
-If you are using version control, you will want to check in this directory.
-
-Or install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wizard):
-
-::: {.btn-group role="group" aria-label="Quarto Wizard installer options"}
-
-[Visual Studio Code](vscode://mcanouil.quarto-wizard/install?repo={{< var extension.wizard-reference >}}){.btn .btn-outline-primary title="Install {{< var extension.reference >}} in Visual Studio Code using the Quarto Wizard extension."}
-[Positron](positron://mcanouil.quarto-wizard/install?repo={{< var extension.wizard-reference >}}){.btn .btn-outline-primary title="Install {{< var extension.reference >}} in Positron using the Quarto Wizard extension."}
-[VSCodium](vscodium://mcanouil.quarto-wizard/install?repo={{< var extension.wizard-reference >}}){.btn .btn-outline-primary title="Install {{< var extension.reference >}} in VSCodium using the Quarto Wizard extension."}
-
-:::
 
 ## Quick start
 
