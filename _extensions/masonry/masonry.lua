@@ -353,6 +353,6 @@ local function Pandoc(doc)
   return doc
 end
 
-return {
+return check.guard(checker, {
   { Pandoc = Pandoc }
-}
+})

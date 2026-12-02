@@ -1,0 +1,19 @@
+---
+title: "Enabled fixture"
+format: html
+filters:
+  - masonry
+extensions:
+  masonry:
+    wait-for-images: true
+---
+
+::: {.grid masonry-gutter="10"}
+::: grid-item
+One
+:::
+
+::: grid-item
+Two
+:::
+:::
