@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- feat: Add the `enabled` option to turn the extension off on a page.
+
 ## 0.5.1 (2026-12-01)
 
 ### Refactoring
