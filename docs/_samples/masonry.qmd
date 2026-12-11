@@ -1,0 +1,76 @@
+---
+title: "Masonry grid"
+format:
+  html:
+    output-file: masonry.html
+    embed-resources: true
+    include-in-header:
+      - text: |
+          <style>
+            .grid-item { width: 160px; height: 120px; float: left; background: #D26; border: 2px solid #333; border-color: hsla(0, 0%, 0%, 0.5); border-radius: 5px; box-sizing: border-box; }
+            .grid-item--width2 { width: 320px; }
+            .grid-item--width3 { width: 480px; }
+            .grid-item--height2 { height: 200px; }
+            .grid-item--height3 { height: 260px; }
+            .grid-item--height4 { height: 360px; }
+          </style>
+page-layout: full
+toc: false
+filters:
+  - masonry
+extensions:
+  masonry:
+    item-selector: ".grid-item"
+    gutter: 10
+---
+
+A grid of items of uneven size, packed into columns by Masonry.
+
+:::: {.grid}
+::: {.grid-item}
+:::
+::: {.grid-item .grid-item--height2}
+:::
+::: {.grid-item}
+:::
+::: {.grid-item .grid-item--width2}
+:::
+::: {.grid-item .grid-item--height3}
+:::
+::: {.grid-item}
+:::
+::: {.grid-item .grid-item--height2}
+:::
+::: {.grid-item}
+:::
+::: {.grid-item .grid-item--width2 .grid-item--height2}
+:::
+::: {.grid-item}
+:::
+::: {.grid-item .grid-item--height3}
+:::
+::: {.grid-item}
+:::
+::: {.grid-item .grid-item--width2}
+:::
+::: {.grid-item .grid-item--height2}
+:::
+::: {.grid-item}
+:::
+::: {.grid-item .grid-item--height4}
+:::
+::: {.grid-item}
+:::
+::: {.grid-item .grid-item--width3}
+:::
+::: {.grid-item}
+:::
+::: {.grid-item .grid-item--height2}
+:::
+::: {.grid-item}
+:::
+::: {.grid-item .grid-item--height3}
+:::
+::: {.grid-item}
+:::
+::::

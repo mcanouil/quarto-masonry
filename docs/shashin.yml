@@ -1,0 +1,24 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-masonry"
+inputs:
+  - ../_extensions/masonry
+  - _samples
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+  - _scripts/sync-extension.sh
+shots:
+  - name: masonry-html-480
+    source: _output/masonry.html
+    kind: html
+    viewport: {width: 480, height: 600}
+  - name: masonry-html-900
+    source: _output/masonry.html
+    kind: html
+    viewport: {width: 900, height: 600}
+  - name: masonry-html-1440
+    source: _output/masonry.html
+    kind: html
+    viewport: {width: 1440, height: 600}

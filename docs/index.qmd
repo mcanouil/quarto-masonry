@@ -9,6 +9,7 @@ authors:
 page-layout: full
 title-block-style: none
 toc: false
+lightbox: auto
 anchor-sections: false
 ---
 
@@ -59,6 +60,21 @@ Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wi
 :::
 
 :::
+
+:::
+
+## See it in each format
+
+One sample grid of items of uneven size, laid out by Masonry.
+The same page is shown at three window widths, and the columns re-pack to fit each one.
+
+::: {layout-ncol=3}
+
+![480 pixels wide](assets/gallery/masonry-html-480.png){group="html" fig-alt="A narrow window with the grid packed into two columns of pink blocks of different heights." width="480" height="600" loading="lazy"}
+
+![900 pixels wide](assets/gallery/masonry-html-900.png){group="html" fig-alt="A medium window with the grid packed into five columns, with no gaps between blocks." width="900" height="600" loading="lazy"}
+
+![1440 pixels wide](assets/gallery/masonry-html-1440.png){group="html" fig-alt="A wide window with the grid packed into many columns, the blocks fitted tightly together." width="1440" height="600" loading="lazy"}
 
 :::
 
