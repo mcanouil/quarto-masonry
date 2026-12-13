@@ -70,11 +70,11 @@ The same page is shown at three window widths, and the columns re-pack to fit ea
 
 ::: {layout-ncol=3}
 
-![480 pixels wide](assets/gallery/masonry-html-480.png){group="html" fig-alt="A narrow window with the grid packed into two columns of pink blocks of different heights." width="480" height="600" loading="lazy"}
+![480 pixels wide](assets/gallery/masonry-html-480.png){group="html" fig-alt="A narrow window with the grid of pink blocks of uneven size packed into two columns, a double-width block spanning both." width="480" height="600" loading="lazy"}
 
-![900 pixels wide](assets/gallery/masonry-html-900.png){group="html" fig-alt="A medium window with the grid packed into five columns, with no gaps between blocks." width="900" height="600" loading="lazy"}
+![900 pixels wide](assets/gallery/masonry-html-900.png){group="html" fig-alt="A medium window with the same pink blocks re-packed into five columns, each block slotted under the shortest column." width="900" height="600" loading="lazy"}
 
-![1440 pixels wide](assets/gallery/masonry-html-1440.png){group="html" fig-alt="A wide window with the grid packed into many columns, the blocks fitted tightly together." width="1440" height="600" loading="lazy"}
+![1440 pixels wide](assets/gallery/masonry-html-1440.png){group="html" fig-alt="A wide window with the same pink blocks re-packed into seven columns, filling the page width in fewer, shorter rows." width="1440" height="600" loading="lazy"}
 
 :::
 
